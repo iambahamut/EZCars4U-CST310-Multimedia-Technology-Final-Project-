@@ -1,0 +1,451 @@
+<!-- EZCars4U HTML  -->
+<!-- ARYA CENGGATA  -->
+<!-- CST2209193     -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EZCars4U</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <h2>EZCars4U</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#hero" class="nav-link">Home</a></li>
+                    <li><a href="#cars" class="nav-link">Cars</a></li>
+                    <li><a href="#booking" class="nav-link">Booking</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><button id="loginBtn" class="btn btn--primary">Login</button></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Car rental made easy for you.</h1>
+                <p class="hero-subtitle">At EZCars4U, we provide the best car rental service in Malaysia with our wide selection of cars and exceptional customer service.</p>
+                <div class="hero-buttons">
+                    <a href="#cars" class="btn btn--primary btn--lg">Browse Cars</a>
+                    <a href="#booking" class="btn btn--secondary btn--lg">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cars" class="car">
+        <div class="container">
+            <h2 class="section-title">Available Cars</h2>
+            <div class="car-filters">
+                <button class="filter-btn active" data-filter="all">All Cars</button>
+                <button class="filter-btn" data-filter="Sedan">Sedan</button>
+                <button class="filter-btn" data-filter="Hatchback">Hatchback</button>
+                <button class="filter-btn" data-filter="SUV">SUV</button>
+                <button class="filter-btn" data-filter="MPV">MPV</button>
+            </div>
+            <div class="car-grid" id="carGrid">
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title">Book Your Car</h2>
+            <div class="booking-form-container">
+                <form id="bookingForm">
+                    <div class="form-group">
+                        <label for="selectedCar" class="form-label">Select Car</label>
+                        <select id="selectedCar" class="form-control" required>
+                            <option value="">Choose a car</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="pickupLocation" class="form-label">Pickup Location</label>
+                        <select id="pickupLocation" class="form-control" required>
+                            <option value="">Select pickup location</option>
+                            <option value="Kuala Lumpur City Center">Kuala Lumpur City Center</option>
+                            <option value="KLIA Airport">KLIA Airport</option>
+                            <option value="KLIA2 Airport">KLIA2 Airport</option>
+                            <option value="Petaling Jaya">Petaling Jaya</option>
+                            <option value="Shah Alam">Shah Alam</option>
+                            <option value="Subang Jaya">Subang Jaya</option>
+                            <option value="Cyberjaya">Cyberjaya</option>
+                            <option value="Putrajaya">Putrajaya</option>
+                            <option value="Johor Bahru">Johor Bahru</option>
+                            <option value="Penang">Penang</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pickupDate" class="form-label">Pickup Date</label>
+                            <input type="date" id="pickupDate" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickupTime" class="form-label">Pickup Time</label>
+                            <select id="pickupTime" class="form-control" required>
+                                <option value="">Select time</option>
+                                <option value="08:00">08:00 AM</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">01:00 PM</option>
+                                <option value="14:00">02:00 PM</option>
+                                <option value="15:00">03:00 PM</option>
+                                <option value="16:00">04:00 PM</option>
+                                <option value="17:00">05:00 PM</option>
+                                <option value="18:00">06:00 PM</option>
+                                <option value="19:00">07:00 PM</option>
+                                <option value="20:00">08:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="returnLocation" class="form-label">Return Location</label>
+                        <select id="returnLocation" class="form-control" required>
+                            <option value="">Select return location</option>
+                            <option value="Kuala Lumpur City Center">Kuala Lumpur City Center</option>
+                            <option value="KLIA Airport">KLIA Airport</option>
+                            <option value="KLIA2 Airport">KLIA2 Airport</option>
+                            <option value="Petaling Jaya">Petaling Jaya</option>
+                            <option value="Shah Alam">Shah Alam</option>
+                            <option value="Subang Jaya">Subang Jaya</option>
+                            <option value="Cyberjaya">Cyberjaya</option>
+                            <option value="Putrajaya">Putrajaya</option>
+                            <option value="Johor Bahru">Johor Bahru</option>
+                            <option value="Penang">Penang</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="returnDate" class="form-label">Return Date</label>
+                            <input type="date" id="returnDate" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="returnTime" class="form-label">Return Time</label>
+                            <select id="returnTime" class="form-control" required>
+                                <option value="">Select time</option>
+                                <option value="08:00">08:00 AM</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">01:00 PM</option>
+                                <option value="14:00">02:00 PM</option>
+                                <option value="15:00">03:00 PM</option>
+                                <option value="16:00">04:00 PM</option>
+                                <option value="17:00">05:00 PM</option>
+                                <option value="18:00">06:00 PM</option>
+                                <option value="19:00">07:00 PM</option>
+                                <option value="20:00">08:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary btn--lg btn--full-width">Book Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Any inquiries? Contact us today!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Phone</strong>
+                            +60 17-385-4301
+                        </div>
+                        <div class="contact-item">
+                            <strong>Email</strong>
+                            CST2209193@xmu.edu.my
+                        </div>
+                        <div class="contact-item">
+                            <strong>Address</strong>
+                            Xiamen University Malaysia<br>
+                            43900 Sepang, Selangor, Malaysia
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Name</label>
+                            <input type="text" id="contactName" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">Email</label>
+                            <input type="email" id="contactEmail" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea id="contactMessage" class="form-control" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--lg btn--full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dashboard" class="dashboard hidden">
+        <div class="container">
+            <h2 class="section-title">Dashboard</h2>
+            <div class="dashboard-content">
+                <div class="user-profile">
+                    <h3>Profile</h3>
+                    <div class="profile-info">
+                        <div class="profile-item">
+                            <span>Name:</span>
+                            <span id="profileName">-</span>
+                        </div>
+                        <div class="profile-item">
+                            <span>Email:</span>
+                            <span id="profileEmail">-</span>
+                        </div>
+                        <div class="profile-item">
+                            <span>Phone:</span>
+                            <span id="profilePhone">-</span>
+                        </div>
+                    </div>
+                    <button id="logoutBtn" class="btn btn--secondary btn--full-width mt-24">Logout</button>
+                </div>
+                <div class="user-bookings">
+                    <h3>My Bookings</h3>
+                    <div id="bookingsContainer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>EZCars4U</h4>
+                    <p>Car rental made easy for you.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#cars">Cars</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>Phone: +60 17-385-4301</li>
+                        <li>Email: CST2209193@xmu.edu.my</li>
+                        <li>Address: Xiamen University Malaysia, SEL</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Arya Cenggata. All rights reserved. | Images taken from <a href="https://www.wikipedia.org/">Wikipedia</a> and <a href="https://www.perodua.com.my/">Perodua MY</a> | Font: <a href="https://fonts.google.com/specimen/Figtree">Figtree</a> | Last updated: <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">4 July 2025</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="loginModal" class="modal login-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Login</h3>
+                <button class="modal-close" id="loginModalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm" class="login-form">
+                    <div class="form-group">
+                        <label for="loginEmail" class="form-label">Email</label>
+                        <input type="email" id="loginEmail" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword" class="form-label">Password</label>
+                        <input type="password" id="loginPassword" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--lg btn--full-width">Login</button>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <p>Don't have an account? <a href="#" id="showRegister">Register here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal register-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Register</h3>
+                <button class="modal-close" id="registerModalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="registerForm" class="register-form">
+                    <div class="form-group">
+                        <label for="registerName" class="form-label">Full Name</label>
+                        <input type="text" id="registerName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerEmail" class="form-label">Email</label>
+                        <input type="email" id="registerEmail" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPhone" class="form-label">Phone</label>
+                        <input type="tel" id="registerPhone" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword" class="form-label">Password</label>
+                        <input type="password" id="registerPassword" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--lg btn--full-width">Register</button>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <p>Already have an account? <a href="#" id="showLogin">Login here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="bookingSummaryModal" class="modal booking-summary-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Booking Summary</h3>
+                <button class="modal-close" id="bookingSummaryModalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="booking-summary">
+                    <h4>Please Review Your Booking</h4>
+                    <div class="summary-details">
+                        <div class="summary-item">
+                            <span>Car:</span>
+                            <span id="summaryCarName">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Pickup Location:</span>
+                            <span id="summaryPickupLocation">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Pickup Date & Time:</span>
+                            <span id="summaryPickupDateTime">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Return Location:</span>
+                            <span id="summaryReturnLocation">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Return Date & Time:</span>
+                            <span id="summaryReturnDateTime">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Duration:</span>
+                            <span id="summaryDuration">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Daily Rate:</span>
+                            <span id="summaryDailyRate">-</span>
+                        </div>
+                        <div class="summary-item total">
+                            <span>Total Amount:</span>
+                            <span id="summaryTotal">RM 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="confirmBookingBtn" class="btn btn--primary btn--lg">Confirm Booking</button>
+                <button id="editBookingBtn" class="btn btn--secondary btn--lg">Edit Booking</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="bookingConfirmationModal" class="modal booking-confirmation-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Booking Confirmed!</h3>
+                <button class="modal-close" id="bookingConfirmationModalClose">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="booking-success-message">
+                    <h4>Thank you for your booking!</h4>
+                    <p>Your car rental has been successfully confirmed. We look forward to serving you.</p>
+                </div>
+                <div class="booking-summary">
+                    <h4>Booking Details</h4>
+                    <div class="summary-details">
+                        <div class="summary-item">
+                            <span>Booking ID:</span>
+                            <span id="confirmationBookingId">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Car:</span>
+                            <span id="confirmationCarName">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Pickup Location:</span>
+                            <span id="confirmationPickupLocation">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Pickup Date & Time:</span>
+                            <span id="confirmationPickupDateTime">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Return Location:</span>
+                            <span id="confirmationReturnLocation">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Return Date & Time:</span>
+                            <span id="confirmationReturnDateTime">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Duration:</span>
+                            <span id="confirmationDuration">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Daily Rate:</span>
+                            <span id="confirmationDailyRate">-</span>
+                        </div>
+                        <div class="summary-item total">
+                            <span>Total Amount:</span>
+                            <span id="confirmationTotal">RM 0</span>
+                        </div>
+                        <div class="summary-item">
+                            <span>Status:</span>
+                            <span class="status status--success">Confirmed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="viewDashboardBtn" class="btn btn--primary btn--lg">View Dashboard</button>
+                <button id="bookAnotherBtn" class="btn btn--secondary btn--lg">Book Another Car</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
